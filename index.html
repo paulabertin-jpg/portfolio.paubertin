@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pau Bertin — creadora de contenido y UGC</title>
+    <meta name="description" content="Pau Bertin, creadora de contenido y UGC en Buenos Aires. Beauty, pelo, moda y eventos. Colaboraciones con Dove, L'Oréal, Brown Bee y más.">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="preload" href="fuentes/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="barra">
+        <a href="#inicio" class="barra-nombre">pau bertin</a>
+        <nav aria-label="Secciones">
+            <a href="#contenido">contenido</a>
+            <a href="#marcas">marcas</a>
+            <a href="#formatos">qué hago</a>
+            <a href="#contacto" class="barra-cta">colaboremos</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="hero">
+            <h1 class="hero-nombre" aria-label="Pau Bertin">
+                <span>pau</span>
+                <span>bertin</span>
+            </h1>
+
+            <div class="abanico" aria-hidden="false">
+                <div class="abanico-tel t1">
+                    <video src="video/dove-body.mp4" poster="img/dove-body.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video para Dove"></video>
+                </div>
+                <div class="abanico-tel t2">
+                    <video src="video/grwm-elvive.mp4" poster="img/grwm-elvive.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video para L'Oréal"></video>
+                </div>
+                <div class="abanico-tel t3">
+                    <video src="video/evento-mine.mp4" poster="img/evento-mine.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video para Mía Skincare"></video>
+                </div>
+                <div class="abanico-tel t4">
+                    <video src="video/looks-verano.mp4" poster="img/looks-verano.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video para Looks de verano"></video>
+                </div>
+                <div class="abanico-tel t5">
+                    <video src="video/glow-factor.mp4" poster="img/glow-factor.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video para The Glow Factor"></video>
+                </div>
+                <a class="sticker sticker-ig" href="https://www.instagram.com/paubertin_/" target="_blank" rel="noopener">
+                    <strong>9,5k</strong> en Instagram
+                </a>
+                <a class="sticker sticker-tt" href="https://www.tiktok.com/@paubertinn" target="_blank" rel="noopener">
+                    <strong>11,7k</strong> en TikTok
+                </a>
+            </div>
+
+            <div class="hero-pie">
+                <p>Creadora de contenido y UGC en Buenos Aires. Hago videos de beauty, pelo, moda y lo que pasa en mi día, pensados para que la gente se quede mirando.</p>
+                <a href="#contacto" class="boton">Quiero colaborar con Pau</a>
+            </div>
+        </section>
+
+        <section id="marcas" class="marcas">
+            <h2 class="titulo-seccion">Marcas que ya confiaron</h2>
+            <ul class="marcas-lista">
+                <li>Dove</li>
+                <li>Caos Eyewear</li>
+                <li>Publend</li>
+                <li>Tentroya</li>
+                <li>The Glow Factor</li>
+                <li>Brown Bee</li>
+            </ul>
+            <div class="eventos">
+                <p class="eventos-intro">Y me invitaron a sus eventos:</p>
+                <ul class="eventos-lista">
+                    <li>L'Oréal</li>
+                    <li>Mía Colors</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contenido" class="contenido">
+            <div class="contenido-cabecera">
+                <h2 class="titulo-seccion">Contenido</h2>
+                <p>Pasá el mouse para verlos. Tocá un video para escucharlo con sonido.</p>
+                <div class="filtros" role="group" aria-label="Filtrar contenido">
+                    <button type="button" class="filtro activo" data-filtro="todo" aria-pressed="true">Todo</button>
+                    <button type="button" class="filtro" data-filtro="beauty" aria-pressed="false">Beauty</button>
+                    <button type="button" class="filtro" data-filtro="pelo" aria-pressed="false">Pelo</button>
+                    <button type="button" class="filtro" data-filtro="moda" aria-pressed="false">Moda</button>
+                    <button type="button" class="filtro" data-filtro="eventos" aria-pressed="false">Eventos</button>
+                </div>
+            </div>
+            <div class="reels">
+            <figure class="reel" data-cat="beauty">
+                <button class="reel-pantalla" type="button" aria-label="Reproducir Body care con sonido">
+                    <video src="video/dove-body.mp4" poster="img/dove-body.jpg" muted loop playsinline preload="none"></video>
+                    <span class="reel-sonido" aria-hidden="true">sonido</span>
+                </button>
+                <figcaption>
+                    <span class="reel-marca">Dove</span>
+                    <span class="reel-titulo">Body care</span>
+                </figcaption>
+            </figure>
+            <figure class="reel" data-cat="pelo eventos">
+                <button class="reel-pantalla" type="button" aria-label="Reproducir GRWM para el evento Elvive Dream Liso con sonido">
+                    <video src="video/grwm-elvive.mp4" poster="img/grwm-elvive.jpg" muted loop playsinline preload="none"></video>
+                    <span class="reel-sonido" aria-hidden="true">sonido</span>
+                </button>
+                <figcaption>
+                    <span class="reel-marca">L'Oréal</span>
+                    <span class="reel-titulo">GRWM para el evento Elvive Dream Liso</span>
+                </figcaption>
+            </figure>
+            <figure class="reel" data-cat="beauty">
+                <button class="reel-pantalla" type="button" aria-label="Reproducir Autobronceante en casa con sonido">
+                    <video src="video/brown-bee.mp4" poster="img/brown-bee.jpg" muted loop playsinline preload="none"></video>
+                    <span class="reel-sonido" aria-hidden="true">sonido</span>
+                </button>
+                <figcaption>
+                    <span class="reel-marca">Brown Bee</span>
+                    <span class="reel-titulo">Autobronceante en casa</span>
+                </figcaption>
+            </figure>
+            <figure class="reel" data-cat="beauty">
+                <button class="reel-pantalla" type="button" aria-label="Reproducir Unboxing de skincare con sonido">
+                    <video src="video/glow-factor.mp4" poster="img/glow-factor.jpg" muted loop playsinline preload="none"></video>
+                    <span class="reel-sonido" aria-hidden="true">sonido</span>
+                </button>
+                <figcaption>
+                    <span class="reel-marca">The Glow Factor</span>
+                    <span class="reel-titulo">Unboxing de skincare</span>
+                </figcaption>
+            </figure>
+            <figure class="reel" data-cat="eventos beauty">
+                <button class="reel-pantalla" type="button" aria-label="Reproducir Lanzamiento de MINE con sonido">
+                    <video src="video/evento-mine.mp4" poster="img/evento-mine.jpg" muted loop playsinline preload="none"></video>
+                    <span class="reel-sonido" aria-hidden="true">sonido</span>
+                </button>
+                <figcaption>
+                    <span class="reel-marca">Mía Skincare</span>
+                    <span class="reel-titulo">Lanzamiento de MINE</span>
+                </figcaption>
+            </figure>
+            <figure class="reel" data-cat="beauty">
+                <button class="reel-pantalla" type="button" aria-label="Reproducir Maquillarme en los semáforos con sonido">
+                    <video src="video/makeup-semaforo.mp4" poster="img/makeup-semaforo.jpg" muted loop playsinline preload="none"></video>
+                    <span class="reel-sonido" aria-hidden="true">sonido</span>
+                </button>
+                <figcaption>
+                    <span class="reel-marca">Contenido propio</span>
+                    <span class="reel-titulo">Maquillarme en los semáforos</span>
+                </figcaption>
+            </figure>
+            <figure class="reel" data-cat="pelo">
+                <button class="reel-pantalla" type="button" aria-label="Reproducir Mi rutina de pelo de verano con sonido">
+                    <video src="video/rutina-pelo.mp4" poster="img/rutina-pelo.jpg" muted loop playsinline preload="none"></video>
+                    <span class="reel-sonido" aria-hidden="true">sonido</span>
+                </button>
+                <figcaption>
+                    <span class="reel-marca">Contenido propio</span>
+                    <span class="reel-titulo">Mi rutina de pelo de verano</span>
+                </figcaption>
+            </figure>
+            <figure class="reel" data-cat="moda">
+                <button class="reel-pantalla" type="button" aria-label="Reproducir Looks de verano con sonido">
+                    <video src="video/looks-verano.mp4" poster="img/looks-verano.jpg" muted loop playsinline preload="none"></video>
+                    <span class="reel-sonido" aria-hidden="true">sonido</span>
+                </button>
+                <figcaption>
+                    <span class="reel-marca">Contenido propio</span>
+                    <span class="reel-titulo">Looks de verano</span>
+                </figcaption>
+            </figure>
+            <figure class="reel" data-cat="eventos pelo">
+                <button class="reel-pantalla" type="button" aria-label="Reproducir Evento Elvive con sonido">
+                    <video src="video/evento-elvive.mp4" poster="img/evento-elvive.jpg" muted loop playsinline preload="none"></video>
+                    <span class="reel-sonido" aria-hidden="true">sonido</span>
+                </button>
+                <figcaption>
+                    <span class="reel-marca">L'Oréal</span>
+                    <span class="reel-titulo">Evento Elvive</span>
+                </figcaption>
+            </figure>
+            <figure class="reel" data-cat="moda">
+                <button class="reel-pantalla" type="button" aria-label="Reproducir Outfit deportivo con sonido">
+                    <video src="video/outfit-deportivo.mp4" poster="img/outfit-deportivo.jpg" muted loop playsinline preload="none"></video>
+                    <span class="reel-sonido" aria-hidden="true">sonido</span>
+                </button>
+                <figcaption>
+                    <span class="reel-marca">Contenido propio</span>
+                    <span class="reel-titulo">Outfit deportivo</span>
+                </figcaption>
+            </figure>
+            <figure class="reel" data-cat="pelo">
+                <button class="reel-pantalla" type="button" aria-label="Reproducir A cortar con sonido">
+                    <video src="video/corte-pelo.mp4" poster="img/corte-pelo.jpg" muted loop playsinline preload="none"></video>
+                    <span class="reel-sonido" aria-hidden="true">sonido</span>
+                </button>
+                <figcaption>
+                    <span class="reel-marca">Contenido propio</span>
+                    <span class="reel-titulo">A cortar</span>
+                </figcaption>
+            </figure>
+            <figure class="reel" data-cat="moda">
+                <button class="reel-pantalla" type="button" aria-label="Reproducir Look de invierno con sonido">
+                    <video src="video/look-invierno.mp4" poster="img/look-invierno.jpg" muted loop playsinline preload="none"></video>
+                    <span class="reel-sonido" aria-hidden="true">sonido</span>
+                </button>
+                <figcaption>
+                    <span class="reel-marca">Contenido propio</span>
+                    <span class="reel-titulo">Look de invierno</span>
+                </figcaption>
+            </figure>
+            <figure class="reel" data-cat="moda">
+                <button class="reel-pantalla" type="button" aria-label="Reproducir Try-on de zapatos con sonido">
+                    <video src="video/try-on.mp4" poster="img/try-on.jpg" muted loop playsinline preload="none"></video>
+                    <span class="reel-sonido" aria-hidden="true">sonido</span>
+                </button>
+                <figcaption>
+                    <span class="reel-marca">Contenido propio</span>
+                    <span class="reel-titulo">Try-on de zapatos</span>
+                </figcaption>
+            </figure>
+            <figure class="reel" data-cat="moda">
+                <button class="reel-pantalla" type="button" aria-label="Reproducir Unboxing con sonido">
+                    <video src="video/unboxing.mp4" poster="img/unboxing.jpg" muted loop playsinline preload="none"></video>
+                    <span class="reel-sonido" aria-hidden="true">sonido</span>
+                </button>
+                <figcaption>
+                    <span class="reel-marca">Contenido propio</span>
+                    <span class="reel-titulo">Unboxing</span>
+                </figcaption>
+            </figure>
+            </div>
+        </section>
+
+        <section id="formatos" class="formatos">
+            <h2 class="titulo-seccion">Qué puedo hacer por tu marca</h2>
+            <dl class="formatos-lista">
+                <div>
+                    <dt>UGC</dt>
+                    <dd>Videos con tu producto en mi voz y mi estilo, listos para que los uses en tus anuncios y redes.</dd>
+                </div>
+                <div>
+                    <dt>Reels y TikToks</dt>
+                    <dd>Contenido publicado en mis cuentas, pensado para la audiencia de cada plataforma.</dd>
+                </div>
+                <div>
+                    <dt>Unboxings y reseñas</dt>
+                    <dd>Te muestro el producto desde que llega: el packaging, la textura, cómo se usa y qué me pareció.</dd>
+                </div>
+                <div>
+                    <dt>GRWM y rutinas</dt>
+                    <dd>Tu producto dentro de mi rutina real de skincare, pelo o maquillaje.</dd>
+                </div>
+                <div>
+                    <dt>Cobertura de eventos</dt>
+                    <dd>Lanzamientos y activaciones contados en stories y reels, en el momento.</dd>
+                </div>
+            </dl>
+        </section>
+
+        <section id="contacto" class="contacto">
+            <h2 class="contacto-titulo">¿Hacemos algo juntas?</h2>
+            <a class="contacto-mail" href="mailto:paub.studio@gmail.com?subject=Colaboración%20con%20Pau%20Bertin">paub.studio@gmail.com</a>
+            <ul class="contacto-redes">
+                <li><a href="https://www.instagram.com/paubertin_/" target="_blank" rel="noopener">Instagram @paubertin_</a></li>
+                <li><a href="https://www.tiktok.com/@paubertinn" target="_blank" rel="noopener">TikTok @paubertinn</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <p>Pau Bertin, Buenos Aires</p>
+        <p>Diseño y contenido propios</p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>
