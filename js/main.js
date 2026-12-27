@@ -65,8 +65,8 @@ filtros.forEach((filtro) => {
     });
 });
 
-// ---------- Abanico: los videos se pausan si no se ven ----------
-const telefonos = document.querySelectorAll('.abanico-tel video');
+// ---------- Videos chiquitos de la frase: se pausan si no se ven ----------
+const telefonos = document.querySelectorAll('.mini video');
 if ('IntersectionObserver' in window) {
     const obs = new IntersectionObserver((entradas) => {
         entradas.forEach((e) => {
